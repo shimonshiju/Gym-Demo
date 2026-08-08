@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AURA ATHLETICS // Ultra-Premium Modern Fitness Portal</title>
+  
+  <!-- Google Fonts: Anton, Bebas Neue, Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" integrity="sha512-DTOQO9RWCH3ppGqcWaEA1BIZOC6xxalwEsw9c2QQeAIftl+Vegovlnee1c9QX4TctnWMn13TZye+giMm8e2LwA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="cyber-body">
+
+  <!-- Background Cyber Grid & Glow Orbs -->
+  <div class="cyber-grid-bg"></div>
+  <div class="glow-orb orb-lime"></div>
+  <div class="glow-orb orb-cyan"></div>
+
+  <!-- NAVIGATION HEADER -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="brand-logo" id="nav-brand-logo">
+        <span class="logo-text">AURA</span>
+        <span class="logo-accent">//</span>
+        <span class="logo-sub">ATHLETICS</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#calculator" class="nav-item"><i class="fa-solid fa-calculator text-lime"></i> Bio-Calculator</a>
+        <a href="#schedule" class="nav-item"><i class="fa-solid fa-calendar-days"></i> Schedule</a>
+        <a href="#trainers" class="nav-item"><i class="fa-solid fa-dumbbell"></i> Elite Trainers</a>
+        <a href="#pricing" class="nav-item"><i class="fa-solid fa-bolt"></i> Memberships</a>
+        <a href="#reviews" class="nav-item"><i class="fa-solid fa-trophy"></i> Results</a>
+      </nav>
+
+      <div class="nav-cta-group">
+        <button class="btn btn-lime shadow-glow open-vip-modal" id="nav-vip-btn">
+          <i class="fa-solid fa-ticket"></i> CLAIM VIP PASS
+        </button>
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Toggle Mobile Navigation">
+          <i class="fa-solid fa-bars-staggered" id="menu-icon"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu">
+      <div class="mobile-menu-header">
+        <div class="brand-logo">
+          <span class="logo-text">AURA</span>
+          <span class="logo-accent">//</span>
+          <span class="logo-sub">ATHLETICS</span>
+        </div>
+        <button class="close-mobile-menu" id="close-mobile-menu" aria-label="Close menu">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <div class="mobile-links">
+        <a href="#calculator" class="mobile-item"><i class="fa-solid fa-calculator text-lime"></i> Bio-Calculator</a>
+        <a href="#schedule" class="mobile-item"><i class="fa-solid fa-calendar-days"></i> Class Schedule</a>
+        <a href="#trainers" class="mobile-item"><i class="fa-solid fa-dumbbell"></i> Elite Trainers</a>
+        <a href="#pricing" class="mobile-item"><i class="fa-solid fa-bolt"></i> Memberships</a>
+        <a href="#reviews" class="mobile-item"><i class="fa-solid fa-trophy"></i> Member Stories</a>
+      </div>
+      <div class="mobile-cta-box">
+        <button class="btn btn-lime btn-full open-vip-modal" id="mobile-vip-btn">
+          <i class="fa-solid fa-ticket"></i> CLAIM 3-DAY VIP PASS
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero">
+      <div class="hero-overlay"></div>
+      <div class="container hero-container">
+        
+        <div class="hero-badge" id="hero-badge">
+          <span class="badge-dot"></span>
+          <span class="badge-text">NEXT-GEN HUMAN PERFORMANCE FACILITY</span>
+        </div>
+
+        <h1 class="hero-title" id="hero-title">
+          REDEFINE YOUR <br>
+          <span class="text-gradient-lime">HUMAN POTENTIAL.</span>
+        </h1>
+
+        <p class="hero-description" id="hero-desc">
+          Step into a 15,000 sq ft hyper-tech athletic sanctuary engineered for peak physical evolution. 
+          Biometric tracking, Olympic-grade iron, infrared recovery labs, and elite human performance coaches.
+        </p>
+
+        <div class="hero-actions" id="hero-actions">
+          <button class="btn btn-lime btn-lg shadow-glow-lg open-vip-modal" id="hero-cta-vip">
+            <i class="fa-solid fa-bolt"></i> CLAIM 3-DAY VIP PASS
+          </button>
+          <a href="#pricing" class="btn btn-ghost btn-lg" id="hero-cta-pricing">
+            <i class="fa-solid fa-compass"></i> EXPLORE MEMBERSHIPS
+          </a>
+        </div>
+
+        <!-- STATS COUNTER ROW -->
+        <div class="stats-counter-row" id="stats-counter-row">
+          <div class="stat-card" id="stat-card-1">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="15000">0</span>
+              <span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">SQ FT HYPER FACILITY</div>
+          </div>
+
+          <div class="stat-card" id="stat-card-2">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="50">0</span>
+              <span class="stat-plus">+</span>
+            </div>
+            <div class="stat-label">ELITE MASTER COACHES</div>
+          </div>
+
+          <div class="stat-card" id="stat-card-3">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="24">0</span>
+              <span class="stat-slash">/</span>
+              <span class="stat-number-static">7</span>
+            </div>
+            <div class="stat-label">BIOMETRIC VIP ACCESS</div>
+          </div>
+
+          <div class="stat-card" id="stat-card-4">
+            <div class="stat-number-wrapper">
+              <span class="stat-number" data-target="99">0</span>
+              <span class="stat-decimal">.4</span>
+              <span class="stat-percent">%</span>
+            </div>
+            <div class="stat-label">MEMBER GOAL SUCCESS</div>
+          </div>
+        </div>
+
+        <!-- DUMBBELL SCROLL DOWN UI -->
+        <a href="#calculator" class="dumbbell-scroll-widget" id="dumbbell-scroll-widget" aria-label="Scroll down to bio-performance calculator">
+          <div class="dumbbell-scroll-inner">
+            <div class="dumbbell-graphic">
+              <span class="weight-plate weight-plate-outer left"></span>
+              <span class="weight-plate weight-plate-inner left"></span>
+              <div class="dumbbell-handle">
+                <i class="fa-solid fa-dumbbell dumbbell-icon"></i>
+              </div>
+              <span class="weight-plate weight-plate-inner right"></span>
+              <span class="weight-plate weight-plate-outer right"></span>
+            </div>
+            <div class="scroll-label-group">
+              <span class="scroll-text">SCROLL DOWN</span>
+              <i class="fa-solid fa-angles-down scroll-arrow-icon"></i>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </section>
+
+    <!-- BIO-PERFORMANCE CALCULATOR & WORKOUT BUILDER SECTION -->
+    <section class="section calculator-section" id="calculator">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-microchip"></i> PROPRIETARY TECH</div>
+          <h2 class="section-title">BIO-PERFORMANCE <span class="text-cyan">ENGINE & SPLIT BUILDER</span></h2>
+          <p class="section-subtitle">
+            Input your biometric parameters to generate your personalized 12-week athletic projection and optimal training split.
+          </p>
+        </div>
+
+        <div class="calculator-grid" id="calculator-grid">
+          <!-- INPUT CONTROLS PANEL -->
+          <div class="glass-panel calc-input-panel" id="calc-input-panel">
+            <h3 class="panel-title"><i class="fa-solid fa-sliders text-lime"></i> BIOMETRIC INPUTS</h3>
+
+            <!-- Goal Selector -->
+            <div class="form-group">
+              <label class="form-label">PRIMARY ATHLETIC GOAL</label>
+              <div class="goal-selector-grid" id="goal-selector-grid">
+                <button type="button" class="goal-btn active" data-goal="muscle">
+                  <i class="fa-solid fa-dumbbell"></i>
+                  <span>Hypertrophy & Lean Mass</span>
+                </button>
+                <button type="button" class="goal-btn" data-goal="shred">
+                  <i class="fa-solid fa-fire-flame-curved"></i>
+                  <span>Fat Loss & Shred</span>
+                </button>
+                <button type="button" class="goal-btn" data-goal="power">
+                  <i class="fa-solid fa-weight-hanging"></i>
+                  <span>Raw Strength & Power</span>
+                </button>
+                <button type="button" class="goal-btn" data-goal="hybrid">
+                  <i class="fa-solid fa-heart-pulse"></i>
+                  <span>Hybrid Conditioning</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Fitness Level Slider -->
+            <div class="form-group">
+              <div class="slider-header">
+                <label class="form-label">CURRENT FITNESS LEVEL</label>
+                <span class="slider-badge" id="fitness-level-badge">LVL 5 // ADVANCED</span>
+              </div>
+              <input type="range" min="1" max="10" value="5" class="cyber-range" id="fitness-level-slider">
+              <div class="range-ticks">
+                <span>1 (Novice)</span>
+                <span>5 (Intermediate)</span>
+                <span>10 (Apex)</span>
+              </div>
+            </div>
+
+            <!-- Weekly Commitment Slider -->
+            <div class="form-group">
+              <div class="slider-header">
+                <label class="form-label">WEEKLY COMMITMENT</label>
+                <span class="slider-badge badge-cyan" id="days-badge">4 DAYS / WEEK</span>
+              </div>
+              <input type="range" min="2" max="6" value="4" class="cyber-range range-cyan" id="days-slider">
+              <div class="range-ticks">
+                <span>2 Days</span>
+                <span>4 Days</span>
+                <span>6 Days</span>
+              </div>
+            </div>
+
+            <!-- Body Weight Input -->
+            <div class="form-group">
+              <label class="form-label" for="calc-weight-input">CURRENT BODY WEIGHT (LBS)</label>
+              <div class="input-with-icon">
+                <i class="fa-solid fa-weight-scale"></i>
+                <input type="number" id="calc-weight-input" value="180" min="90" max="350" class="cyber-input">
+              </div>
+            </div>
+          </div>
+
+          <!-- OUTPUT METRICS & WORKOUT PREVIEW PANEL -->
+          <div class="glass-panel calc-output-panel" id="calc-output-panel">
+            <h3 class="panel-title"><i class="fa-solid fa-chart-line text-cyan"></i> 12-WEEK PROJECTION MATRIX</h3>
+
+            <div class="metrics-card-grid">
+              <div class="metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-arrow-trend-up text-lime"></i></div>
+                <div class="metric-value" id="res-lean-mass">+8.4 LBS</div>
+                <div class="metric-label">ESTIMATED LEAN MASS GAIN</div>
+              </div>
+
+              <div class="metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-bolt text-cyan"></i></div>
+                <div class="metric-value" id="res-caloric-burn">3,450 KCAL</div>
+                <div class="metric-label">DAILY BURN METABOLIC CAPACITY</div>
+              </div>
+
+              <div class="metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-gauge-high text-lime"></i></div>
+                <div class="metric-value" id="res-score">88 / 100</div>
+                <div class="metric-label">BIO-PERFORMANCE INDEX</div>
+              </div>
+
+              <div class="metric-box">
+                <div class="metric-icon"><i class="fa-solid fa-gem text-cyan"></i></div>
+                <div class="metric-value text-lime" id="res-recommended-tier">PRO ATHLETE</div>
+                <div class="metric-label">RECOMMENDED MEMBERSHIP TIER</div>
+              </div>
+            </div>
+
+            <!-- Generated Workout Split Card Preview -->
+            <div class="workout-preview-card" id="workout-preview-card">
+              <div class="workout-card-header">
+                <div class="workout-card-title" id="workout-card-title">
+                  <i class="fa-solid fa-layer-group text-lime"></i> GENERATED SPLIT PREVIEW
+                </div>
+                <span class="workout-tag" id="workout-tag">4-DAY POWER HYPERTROPHY</span>
+              </div>
+              <div class="workout-schedule-preview" id="workout-schedule-preview">
+                <!-- Dynamically rendered via script.js -->
+              </div>
+              <div class="workout-card-footer">
+                <button class="btn btn-lime btn-full open-vip-modal" id="calc-claim-plan-btn">
+                  <i class="fa-solid fa-file-contract"></i> UNLOCK FULL 12-WEEK BIO PROGRAM
+                </button>
+              </div>
+            </div>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTERACTIVE CLASS SCHEDULE MATRIX SECTION -->
+    <section class="section schedule-section" id="schedule">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-tag"><i class="fa-solid fa-fire text-lime"></i> HIGH INTENSITY GRID</div>
+          <h2 class="section-title">MASTER CLASS <span class="text-lime">SCHEDULE MATRIX</span></h2>
+          <p class="section-subtitle">
+            Filter high-energy group athletic sessions by training modality and day of the week. Reserve your spot instantly.
+          </p>
+        </div>
+
+        <!-- DAY SELECTOR TABS -->
+        <div class="schedule-day-tabs" id="schedule-day-tabs">
+          <button class="day-tab active" data-day="Mon">MON</button>
+          <button class="day-tab" data-day="Tue">TUE</button>
+          <button class="day-tab" data-day="Wed">WED</button>
+          <button class="day-tab" data-day="Thu">THU</button>
+          <button class="day-tab" data-day="Fri">FRI</button>
+          <button class="day-tab" data-day="Sat">SAT</button>
+          <button class="day-tab" data-day="Sun">SUN</button>
+        </div>
+
+        <!-- CATEGORY FILTERS -->
+        <div class="schedule-cat-filters" id="schedule-cat-filters">
+          <button class="cat-filter active" data-category="All"><i class="fa-solid fa-border-all"></i> All Classes</button>
+          <button class="cat-filter" data-category="HIIT"><i class="fa-solid fa-bolt"></i> HIIT & Metabolic</button>
+          <button class="cat-filter" data-category="Strength"><i class="fa-solid fa-dumbbell"></i> Heavy Strength</button>
+          <button class="cat-filter" data-category="Recovery"><i class="fa-solid fa-spa"></i> Mobility & Recovery</button>
+          <button class="cat-filter" data-category="Combat"><i class="fa-solid fa-hand-fist"></i> Combat Conditioning</button>
+        </div>
+
+        <!-- SCHEDULE CARDS GRID -->
+        <div class="schedule-cards-grid" id="schedule-cards-grid">
+          <!-- Dynamically populated via script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ELITE TRAINER SHOWCASE SECTION -->
+    <section class="section trainers-section" id="trainers">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-user-ninja text-cyan"></i> APEX HUMAN COACHES</div>
+          <h2 class="section-title">ELITE COACHING <span class="text-cyan">FACULTY</span></h2>
+          <p class="section-subtitle">
+            Train alongside former Olympians, IFBB pros, biomechanists, and world-class strength & conditioning specialists.
+          </p>
+        </div>
+
+        <div class="trainers-grid" id="trainers-grid">
+          <!-- Trainer Card 1 -->
+          <div class="glass-panel trainer-card" id="trainer-card-1">
+            <div class="trainer-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1567013127542-490d757e51fc?q=80&w=800&auto=format&fit=crop" alt="Coach Marcus Vance" class="trainer-img" loading="lazy">
+              <div class="trainer-badge">HEAD OF STRENGTH</div>
+            </div>
+            <div class="trainer-content">
+              <h3 class="trainer-name">MARCUS VANCE</h3>
+              <div class="trainer-specialty"><i class="fa-solid fa-award text-lime"></i> Olympic Lifting & Hypertrophy</div>
+              <div class="trainer-credentials">CSCS / Ex-USA Weightlifting National Team</div>
+              <p class="trainer-bio">Specializes in maximal power output, neuromuscular adaptation, and structural hypertrophy development.</p>
+              <button class="btn btn-outline-lime btn-sm view-philosophy-btn" data-trainer="vance">
+                <i class="fa-solid fa-quote-left"></i> VIEW PHILOSOPHY
+              </button>
+            </div>
+          </div>
+
+          <!-- Trainer Card 2 -->
+          <div class="glass-panel trainer-card" id="trainer-card-2">
+            <div class="trainer-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?q=80&w=800&auto=format&fit=crop" alt="Coach Elena Rostova" class="trainer-img" loading="lazy">
+              <div class="trainer-badge badge-cyan">METABOLIC HEAD</div>
+            </div>
+            <div class="trainer-content">
+              <h3 class="trainer-name">ELENA ROSTOVA</h3>
+              <div class="trainer-specialty"><i class="fa-solid fa-fire text-cyan"></i> HIIT & Bio-Mechanics</div>
+              <div class="trainer-credentials">M.Sc. Kinesiology / IFBB Pro Figure</div>
+              <p class="trainer-bio">Master of mitochondrial density training, body recomposition, and high-threshold cardiovascular conditioning.</p>
+              <button class="btn btn-outline-cyan btn-sm view-philosophy-btn" data-trainer="rostova">
+                <i class="fa-solid fa-quote-left"></i> VIEW PHILOSOPHY
+              </button>
+            </div>
+          </div>
+
+          <!-- Trainer Card 3 -->
+          <div class="glass-panel trainer-card" id="trainer-card-3">
+            <div class="trainer-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=800&auto=format&fit=crop" alt="Coach Jaxson Thorne" class="trainer-img" loading="lazy">
+              <div class="trainer-badge">COMBAT & POWER</div>
+            </div>
+            <div class="trainer-content">
+              <h3 class="trainer-name">JAXSON THORNE</h3>
+              <div class="trainer-specialty"><i class="fa-solid fa-hand-fist text-lime"></i> Striking & Explosive Athleticism</div>
+              <div class="trainer-credentials">Black Belt BJJ / Ex-Pro Striker</div>
+              <p class="trainer-bio">Fuses combat conditioning with multi-planar rotational power and fast-twitch muscle recruitments.</p>
+              <button class="btn btn-outline-lime btn-sm view-philosophy-btn" data-trainer="thorne">
+                <i class="fa-solid fa-quote-left"></i> VIEW PHILOSOPHY
+              </button>
+            </div>
+          </div>
+
+          <!-- Trainer Card 4 -->
+          <div class="glass-panel trainer-card" id="trainer-card-4">
+            <div class="trainer-image-wrapper">
+              <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?q=80&w=800&auto=format&fit=crop" alt="Coach Maya Sterling" class="trainer-img" loading="lazy">
+              <div class="trainer-badge badge-cyan">RECOVERY DIRECTOR</div>
+            </div>
+            <div class="trainer-content">
+              <h3 class="trainer-name">MAYA STERLING</h3>
+              <div class="trainer-specialty"><i class="fa-solid fa-spa text-cyan"></i> Mobility, Infrared & Cryo Recovery</div>
+              <div class="trainer-credentials">Doctor of Physical Therapy (DPT) / FRC Specialist</div>
+              <p class="trainer-bio">Focuses on joint longevity, fascial release, infrared cold-plunge protocol optimization, and injury prevention.</p>
+              <button class="btn btn-outline-cyan btn-sm view-philosophy-btn" data-trainer="sterling">
+                <i class="fa-solid fa-quote-left"></i> VIEW PHILOSOPHY
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TIERED MEMBERSHIP ARCHITECTURE SECTION -->
+    <section class="section pricing-section" id="pricing">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-gem text-lime"></i> VIP MEMBERSHIPS</div>
+          <h2 class="section-title">MEMBERSHIP <span class="text-gradient-lime">ARCHITECTURE</span></h2>
+          <p class="section-subtitle">
+            Choose your level of access. Unlock hyper-tech equipment, biomechanic labs, recovery suites, and coaching.
+          </p>
+
+          <!-- BILLING TOGGLE -->
+          <div class="billing-toggle-container">
+            <span class="billing-label" id="billing-monthly-label">Monthly Billing</span>
+            <label class="switch">
+              <input type="checkbox" id="billing-toggle">
+              <span class="slider round"></span>
+            </label>
+            <span class="billing-label" id="billing-annual-label">
+              Annual Billing <span class="save-badge">SAVE 20%</span>
+            </span>
+          </div>
+        </div>
+
+        <div class="pricing-grid" id="pricing-grid">
+          <!-- TIER 1: CLUB -->
+          <div class="glass-panel pricing-card" id="pricing-card-club">
+            <div class="pricing-header">
+              <div class="plan-name">BASE // CLUB</div>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="149" data-annual="119">149</span>
+                <span class="period">/ month</span>
+              </div>
+              <p class="plan-desc">For serious lifters seeking premier facilities and foundational biometric access.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check text-lime"></i> Full 15,000 sq ft Floor & Free Weights</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Standard Biometric App & Keycard</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Locker Rooms & Rain Showers</li>
+              <li><i class="fa-solid fa-check text-lime"></i> 2 Group Classes per Month Included</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Infrared Sauna & Cryo Lounge</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated 1-on-1 Master Coach</li>
+            </ul>
+            <button class="btn btn-ghost btn-full select-plan-btn" data-plan="CLUB">
+              SELECT BASE CLUB
+            </button>
+          </div>
+
+          <!-- TIER 2: PRO ATHLETE (POPULAR) -->
+          <div class="glass-panel pricing-card popular-card" id="pricing-card-pro">
+            <div class="popular-glowing-badge"><i class="fa-solid fa-fire"></i> MOST POPULAR</div>
+            <div class="pricing-header">
+              <div class="plan-name text-lime">POPULAR // PRO ATHLETE</div>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="249" data-annual="199">249</span>
+                <span class="period">/ month</span>
+              </div>
+              <p class="plan-desc">Comprehensive access for high-performance athletes ready to accelerate progress.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check text-lime"></i> 24/7 Biometric VIP Entry Access</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Unlimited Group Masterclasses</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Unlimited Infrared Sauna & Cold Plunge</li>
+              <li><i class="fa-solid fa-check text-lime"></i> Full Bio-Performance App & Workout Builder</li>
+              <li><i class="fa-solid fa-check text-lime"></i> 2 Monthly DEXA Scan Body Comps</li>
+              <li class="disabled"><i class="fa-solid fa-xmark"></i> Dedicated 1-on-1 Master Coach</li>
+            </ul>
+            <button class="btn btn-lime btn-full shadow-glow select-plan-btn" data-plan="PRO ATHLETE">
+              CLAIM PRO ATHLETE TIER
+            </button>
+          </div>
+
+          <!-- TIER 3: BLACK CARD VIP -->
+          <div class="glass-panel pricing-card vip-card" id="pricing-card-vip">
+            <div class="pricing-header">
+              <div class="plan-name text-cyan">ELITE // BLACK CARD VIP</div>
+              <div class="plan-price">
+                <span class="currency">$</span>
+                <span class="amount" data-monthly="399" data-annual="319">399</span>
+                <span class="period">/ month</span>
+              </div>
+              <p class="plan-desc">The ultimate all-inclusive human performance suite with dedicated 1-on-1 coaching.</p>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fa-solid fa-check text-cyan"></i> Everything in Pro Athlete Tier</li>
+              <li><i class="fa-solid fa-check text-cyan"></i> Dedicated 1-on-1 Master Coach Included</li>
+              <li><i class="fa-solid fa-check text-cyan"></i> VIP Private Locker & Laundry Service</li>
+              <li><i class="fa-solid fa-check text-cyan"></i> Unlimited DEXA Scans & VO2 Max Testing</li>
+              <li><i class="fa-solid fa-check text-cyan"></i> Guest Pass (Bring 2 Friends Anytime)</li>
+              <li><i class="fa-solid fa-check text-cyan"></i> Custom Nutrition & Biometric Supplement Protocol</li>
+            </ul>
+            <button class="btn btn-outline-cyan btn-full select-plan-btn" data-plan="BLACK CARD VIP">
+              JOIN BLACK CARD VIP
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ATHLETE REVIEWS & TRANSFORMATIONS SECTION -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header text-center">
+          <div class="section-tag"><i class="fa-solid fa-trophy text-lime"></i> VERIFIED RESULTS</div>
+          <h2 class="section-title">MEMBER <span class="text-lime">TRANSFORMATIONS</span></h2>
+          <p class="section-subtitle">
+            Real biometric shifts recorded through our DEXA scanners and performance logging.
+          </p>
+        </div>
+
+        <div class="reviews-grid" id="reviews-grid">
+          <!-- Review 1 -->
+          <div class="glass-panel review-card">
+            <div class="review-metrics-badge">
+              <i class="fa-solid fa-chart-pie text-lime"></i> -16 LBS FAT / +8.5 LBS MUSCLE
+            </div>
+            <p class="review-text">
+              "The Bio-Performance engine dialed in my exact strength split. Within 12 weeks, my DEXA scan confirmed a total body recomposition I thought was impossible."
+            </p>
+            <div class="review-author-row">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?q=80&w=200&auto=format&fit=crop" alt="Sarah K." class="author-avatar">
+              <div class="author-info">
+                <div class="author-name">SARAH K.</div>
+                <div class="author-meta">Pro Athlete Member // 14 Months</div>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            </div>
+          </div>
+
+          <!-- Review 2 -->
+          <div class="glass-panel review-card">
+            <div class="review-metrics-badge badge-cyan">
+              <i class="fa-solid fa-dumbbell text-cyan"></i> +110 LBS DEADLIFT PR
+            </div>
+            <p class="review-text">
+              "Marcus Vance corrected my hip hinge biomechanics on day one. The facility equipment is world class — calibrated plates, Eleiko bars, and infrared sauna recovery."
+            </p>
+            <div class="review-author-row">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=200&auto=format&fit=crop" alt="David M." class="author-avatar">
+              <div class="author-info">
+                <div class="author-name">DAVID M.</div>
+                <div class="author-meta">Black Card VIP Member // 2 Years</div>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            </div>
+          </div>
+
+          <!-- Review 3 -->
+          <div class="glass-panel review-card">
+            <div class="review-metrics-badge">
+              <i class="fa-solid fa-heart-pulse text-lime"></i> BODY FAT 22% &rarr; 11.4%
+            </div>
+            <p class="review-text">
+              "Aura Athletics isn't just a gym; it's a high-energy cathedral of health. The combat conditioning and cold plunges keep my mental edge sharp for corporate life."
+            </p>
+            <div class="review-author-row">
+              <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop" alt="Alexandre V." class="author-avatar">
+              <div class="author-info">
+                <div class="author-name">ALEXANDRE V.</div>
+                <div class="author-meta">Pro Athlete Member // 8 Months</div>
+              </div>
+              <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-top">
+        <div class="footer-brand-box">
+          <div class="brand-logo">
+            <span class="logo-text">AURA</span>
+            <span class="logo-accent">//</span>
+            <span class="logo-sub">ATHLETICS</span>
+          </div>
+          <p class="footer-tagline">
+            The pinnacle of human physical development. Biometrics, heavy iron, and recovery science.
+          </p>
+
+          <!-- LIVE OPERATIONAL STATUS INDICATOR -->
+          <div class="status-indicator-card" id="status-indicator">
+            <span class="status-pulse-dot" id="status-dot"></span>
+            <span class="status-text" id="status-text">🟢 OPEN NOW — CLOSES AT 11:00 PM</span>
+          </div>
+        </div>
+
+        <div class="footer-links-group">
+          <div class="footer-col">
+            <h4 class="footer-title">NAVIGATION</h4>
+            <a href="#calculator">Bio-Calculator</a>
+            <a href="#schedule">Class Matrix</a>
+            <a href="#trainers">Elite Coaches</a>
+            <a href="#pricing">Memberships</a>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">LOCATION & HOURS</h4>
+            <p><i class="fa-solid fa-location-dot text-lime"></i> 880 Cybernetics Way, Suite 100</p>
+            <p>Mon – Fri: 5:00 AM – 11:00 PM</p>
+            <p>Sat – Sun: 6:00 AM – 10:00 PM</p>
+            <p><i class="fa-solid fa-phone text-lime"></i> (800) 555-AURA</p>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-title">NEWSLETTER VIP ACCESS</h4>
+            <p>Subscribe for bio-hacking insights and guest pass drops.</p>
+            <form class="footer-subscribe-form" id="footer-subscribe-form">
+              <input type="email" placeholder="Enter your email" required class="cyber-input input-sm" id="footer-email">
+              <button type="submit" class="btn btn-lime btn-sm"><i class="fa-solid fa-paper-plane"></i></button>
+            </form>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="copyright">&copy; 2026 AURA ATHLETICS LLC. ALL RIGHTS RESERVED.</div>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          <a href="#" aria-label="X / Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#" aria-label="Spotify Podcast"><i class="fa-brands fa-spotify"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- VIP FREE TRIAL PASS MULTI-STEP MODAL -->
+  <div class="modal-backdrop" id="vip-modal-backdrop">
+    <div class="glass-panel modal-card" id="vip-modal-card">
+      <button class="close-modal" id="close-vip-modal" aria-label="Close modal"><i class="fa-solid fa-xmark"></i></button>
+      
+      <div class="modal-header">
+        <div class="modal-badge"><i class="fa-solid fa-ticket text-lime"></i> VIP ACCESS PASS</div>
+        <h3 class="modal-title" id="vip-modal-title">CLAIM YOUR <span class="text-lime">3-DAY VIP PASS</span></h3>
+        <p class="modal-desc">Experience full facility access, recovery labs, and a bio-consultation.</p>
+      </div>
+
+      <!-- PROGRESS STEP BAR -->
+      <div class="step-progress-bar">
+        <div class="step-item active" id="step-dot-1"><span>1</span> Personal Details</div>
+        <div class="step-line"></div>
+        <div class="step-item" id="step-dot-2"><span>2</span> Preferences</div>
+      </div>
+
+      <form id="vip-pass-form">
+        <!-- STEP 1 FIELDS -->
+        <div class="modal-step-content active" id="modal-step-1">
+          <div class="form-group">
+            <label class="form-label" for="vip-full-name">FULL NAME *</label>
+            <input type="text" id="vip-full-name" required placeholder="e.g. Alex Mercer" class="cyber-input">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="vip-email">EMAIL ADDRESS *</label>
+            <input type="email" id="vip-email" required placeholder="alex@domain.com" class="cyber-input">
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="vip-phone">PHONE NUMBER *</label>
+            <input type="tel" id="vip-phone" required placeholder="(555) 019-2831" class="cyber-input">
+          </div>
+
+          <button type="button" class="btn btn-lime btn-full" id="next-step-btn">
+            NEXT: GOAL & TIME SLOT <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- STEP 2 FIELDS -->
+        <div class="modal-step-content" id="modal-step-2">
+          <div class="form-group">
+            <label class="form-label" for="vip-goal">PRIMARY FITNESS GOAL</label>
+            <select id="vip-goal" class="cyber-select">
+              <option value="Hypertrophy & Muscle">Hypertrophy & Muscle Building</option>
+              <option value="Fat Loss & Shred">Lean Shred & Body Recomp</option>
+              <option value="Athletic Performance">Athletic Performance & Power</option>
+              <option value="Longevity & Recovery">Longevity, Mobility & Recovery</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label class="form-label" for="vip-timeslot">PREFERRED TIME SLOT</label>
+            <select id="vip-timeslot" class="cyber-select">
+              <option value="Morning Peak (6:00 AM - 9:00 AM)">Morning Peak (6:00 AM - 9:00 AM)</option>
+              <option value="Midday Power (12:00 PM - 2:00 PM)">Midday Power (12:00 PM - 2:00 PM)</option>
+              <option value="Evening Prime (5:00 PM - 8:00 PM)">Evening Prime (5:00 PM - 8:00 PM)</option>
+              <option value="24/7 Night Owl (9:00 PM - 11:00 PM)">24/7 Night Owl (9:00 PM - 11:00 PM)</option>
+            </select>
+          </div>
+
+          <div class="form-group hidden" id="preselected-plan-group">
+            <label class="form-label">SELECTED TIER</label>
+            <input type="text" id="vip-plan-input" class="cyber-input" readonly value="PRO ATHLETE">
+          </div>
+
+          <div class="step-btn-group">
+            <button type="button" class="btn btn-ghost" id="prev-step-btn">
+              <i class="fa-solid fa-arrow-left"></i> BACK
+            </button>
+            <button type="submit" class="btn btn-lime shadow-glow" id="submit-vip-btn">
+              GENERATE MY PASS <i class="fa-solid fa-qrcode"></i>
+            </button>
+          </div>
+        </div>
+
+        <!-- CONFIRMATION / QR CODE STATE -->
+        <div class="modal-step-content" id="modal-step-success">
+          <div class="success-box">
+            <div class="success-icon"><i class="fa-solid fa-circle-check text-lime"></i></div>
+            <h4 class="success-title">VIP PASS GENERATED!</h4>
+            <p class="success-msg">Your 3-Day All-Access Pass has been issued and sent to your email.</p>
+            
+            <div class="qr-pass-card">
+              <div class="qr-header">AURA ATHLETICS // DIGITAL KEY</div>
+              <div class="qr-code-placeholder">
+                <i class="fa-solid fa-qrcode"></i>
+              </div>
+              <div class="qr-code-val" id="qr-pass-code">AURA-VIP-88910-X</div>
+              <div class="qr-name" id="qr-user-name">ALEX MERCER</div>
+              <div class="qr-validity">VALID FOR 72 HOURS FROM FIRST ENTRY</div>
+            </div>
+
+            <button type="button" class="btn btn-ghost btn-full" id="close-success-btn">
+              CLOSE WINDOW
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- TRAINER PHILOSOPHY MODAL -->
+  <div class="modal-backdrop" id="trainer-modal-backdrop">
+    <div class="glass-panel modal-card" id="trainer-modal-card">
+      <button class="close-modal" id="close-trainer-modal" aria-label="Close trainer modal"><i class="fa-solid fa-xmark"></i></button>
+      <div id="trainer-modal-body">
+        <!-- Dynamically filled via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION CONTAINER -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Custom JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
